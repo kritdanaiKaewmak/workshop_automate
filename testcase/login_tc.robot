@@ -2,6 +2,6 @@
 Resource    ${CURDIR}/../resources/import.robot
 
 *** Test Cases ***
-Test : Login Pass
+AT0001: Verify login with valid username and password
     [Tags]    login
-    Open browser
+    common.Open Saucedemo Web

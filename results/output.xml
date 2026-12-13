@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.1 on win32)" generated="2026-12-13T15:20:34.349187" rpa="false" schemaversion="5">
+<suite id="s1" name="Workshop Automate" source="D:\Assingment API\workshop_automate">
+<suite id="s1-s1" name="Testcase" source="D:\Assingment API\workshop_automate\testcase">
+<suite id="s1-s1-s1" name="Login Tc" source="D:\Assingment API\workshop_automate\testcase\login_tc.robot">
+<test id="s1-s1-s1-t1" name="AT0001: Verify login with valid username and password" line="5">
+<kw name="Open Saucedemo Web" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-13T15:20:34.768500" level="INFO">Opening browser 'gc' to base url 'www.saucedemo.com'.</msg>
+<msg time="2026-12-13T15:20:36.713082" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-13T15:20:36.714350" level="FAIL">InvalidArgumentException: Message: invalid argument
+  (Session info: chrome=158.0.8127.108)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff67d0c2c85+4705]
+	chromedriver!(No symbol) [0x7ff67cfc4b20]
+	chromedriver!GetHandleVerifier [0x7ff67d38968d+2cb10d]
+	chromedriver!GetHandleVerifier [0x7ff67d601b1e+54359e]
+	chromedriver!(No symbol) [0x7ff67ce27166]
+	chromedriver!(No symbol) [0x7ff67ce27d42]
+	chromedriver!(No symbol) [0x7ff67ce357d0]
+	chromedriver!(No symbol) [0x7ff67ce69474]
+	chromedriver!(No symbol) [0x7ff67ce5f68a]
+	chromedriver!(No symbol) [0x7ff67ce68551]
+	chromedriver!(No symbol) [0x7ff67ce4d3f1]
+	chromedriver!(No symbol) [0x7ff67ce4e723]
+	chromedriver!GetHandleVerifier [0x7ff67d526cdf+46875f]
+	chromedriver!GetHandleVerifier [0x7ff67d5483b8+489e38]
+	chromedriver!GetHandleVerifier [0x7ff67d53ca88+47e508]
+	chromedriver!GetHandleVerifier [0x7ff67d1eaede+12c95e]
+	chromedriver!(No symbol) [0x7ff67cfd4003]
+	chromedriver!(No symbol) [0x7ff67cfcebd4]
+	chromedriver!(No symbol) [0x7ff67cfced64]
+	chromedriver!(No symbol) [0x7ff67cfb796c]
+	KERNEL32!BaseThreadInitThunk [0x7ffd6acf259d+1d]
+	ntdll!RtlUserThreadStart [0x7ffd6cccaf78+28]
+</msg>
+<arg>www.saucedemo.com</arg>
+<arg>browser=gc</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-12-13T15:20:34.768500" elapsed="1.951229">InvalidArgumentException: Message: invalid argument
+  (Session info: chrome=158.0.8127.108)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff67d0c2c85+4705]
+	chromedriver!(No symbol) [0x7ff67cfc4b20]
+	chromedriver!GetHandleVerifier [0x7ff67d38968d+2cb10d]
+	chromedriver!GetHandleVerifier [0x7ff67d601b1e+54359e]
+	chromedriver!(No symbol) [0x7ff67ce27166]
+	chromedriver!(No symbol) [0x7ff67ce27d42]
+	chromedriver!(No symbol) [0x7ff67ce357d0]
+	chromedriver!(No symbol) [0x7ff67ce69474]
+	chromedriver!(No symbol) [0x7ff67ce5f68a]
+	chromedriver!(No symbol) [0x7ff67ce68551]
+	chromedriver!(No symbol) [0x7ff67ce4d3f1]
+	chromedriver!(No symbol) [0x7ff67ce4e723]
+	chromedriver!GetHandleVerifier [0x7ff67d526cdf+46875f]
+	chromedriver!GetHandleVerifier [0x7ff67d5483b8+489e38]
+	chromedriver!GetHandleVerifier [0x7ff67d53ca88+47e508]
+	chromedriver!GetHandleVerifier [0x7ff67d1eaede+12c95e]
+	chromedriver!(No symbol) [0x7ff67cfd4003]
+	chromedriver!(No symbol) [0x7ff67cfcebd4]
+	chromedriver!(No symbol) [0x7ff67cfced64]
+	chromedriver!(No symbol) [0x7ff67cfb796c]
+	KERNEL32!BaseThreadInitThunk [0x7ffd6acf259d+1d]
+	ntdll!RtlUserThreadStart [0x7ffd6cccaf78+28]
+</status>
+</kw>
+<status status="FAIL" start="2026-12-13T15:20:34.767481" elapsed="1.952248">InvalidArgumentException: Message: invalid argument
+  (Session info: chrome=158.0.8127.108)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff67d0c2c85+4705]
+	chromedriver!(No symbol) [0x7ff67cfc4b20]
+	chromedriver!GetHandleVerifier [0x7ff67d38968d+2cb10d]
+	chromedriver!GetHandleVerifier [0x7ff67d601b1e+54359e]
+	chromedriver!(No symbol) [0x7ff67ce27166]
+	chromedriver!(No symbol) [0x7ff67ce27d42]
+	chromedriver!(No symbol) [0x7ff67ce357d0]
+	chromedriver!(No symbol) [0x7ff67ce69474]
+	chromedriver!(No symbol) [0x7ff67ce5f68a]
+	chromedriver!(No symbol) [0x7ff67ce68551]
+	chromedriver!(No symbol) [0x7ff67ce4d3f1]
+	chromedriver!(No symbol) [0x7ff67ce4e723]
+	chromedriver!GetHandleVerifier [0x7ff67d526cdf+46875f]
+	chromedriver!GetHandleVerifier [0x7ff67d5483b8+489e38]
+	chromedriver!GetHandleVerifier [0x7ff67d53ca88+47e508]
+	chromedriver!GetHandleVerifier [0x7ff67d1eaede+12c95e]
+	chromedriver!(No symbol) [0x7ff67cfd4003]
+	chromedriver!(No symbol) [0x7ff67cfcebd4]
+	chromedriver!(No symbol) [0x7ff67cfced64]
+	chromedriver!(No symbol) [0x7ff67cfb796c]
+	KERNEL32!BaseThreadInitThunk [0x7ffd6acf259d+1d]
+	ntdll!RtlUserThreadStart [0x7ffd6cccaf78+28]
+</status>
+</kw>
+<tag>login</tag>
+<status status="FAIL" start="2026-12-13T15:20:34.763994" elapsed="1.956969">InvalidArgumentException: Message: invalid argument
+  (Session info: chrome=158.0.8127.108)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff67d0c2c85+4705]
+	chromedriver!(No symbol) [0x7ff67cfc4b20]
+	chromedriver!GetHandleVerifier [0x7ff67d38968d+2cb10d]
+	chromedriver!GetHandleVerifier [0x7ff67d601b1e+54359e]
+	chromedriver!(No symbol) [0x7ff67ce27166]
+	chromedriver!(No symbol) [0x7ff67ce27d42]
+	chromedriver!(No symbol) [0x7ff67ce357d0]
+	chromedriver!(No symbol) [0x7ff67ce69474]
+	chromedriver!(No symbol) [0x7ff67ce5f68a]
+	chromedriver!(No symbol) [0x7ff67ce68551]
+	chromedriver!(No symbol) [0x7ff67ce4d3f1]
+	chromedriver!(No symbol) [0x7ff67ce4e723]
+	chromedriver!GetHandleVerifier [0x7ff67d526cdf+46875f]
+	chromedriver!GetHandleVerifier [0x7ff67d5483b8+489e38]
+	chromedriver!GetHandleVerifier [0x7ff67d53ca88+47e508]
+	chromedriver!GetHandleVerifier [0x7ff67d1eaede+12c95e]
+	chromedriver!(No symbol) [0x7ff67cfd4003]
+	chromedriver!(No symbol) [0x7ff67cfcebd4]
+	chromedriver!(No symbol) [0x7ff67cfced64]
+	chromedriver!(No symbol) [0x7ff67cfb796c]
+	KERNEL32!BaseThreadInitThunk [0x7ffd6acf259d+1d]
+	ntdll!RtlUserThreadStart [0x7ffd6cccaf78+28]
+</status>
+</test>
+<status status="FAIL" start="2026-12-13T15:20:34.387615" elapsed="2.341108"/>
+</suite>
+<status status="FAIL" start="2026-12-13T15:20:34.382602" elapsed="2.350694"/>
+</suite>
+<status status="FAIL" start="2026-12-13T15:20:34.355580" elapsed="2.381729"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">login</stat>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Workshop Automate">Workshop Automate</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="Testcase">Workshop Automate.Testcase</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1-s1" name="Login Tc">Workshop Automate.Testcase.Login Tc</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-12-13T15:20:34.745340" level="ERROR">Error in file 'D:\Assingment API\workshop_automate\resources\import.robot' on line 13: Processing variable file 'D:\Assingment API\workshop_automate\resources\setting\common_setting.yaml' failed: YAML variable file must be a mapping, got None.</msg>
+<msg time="2026-12-13T15:20:34.750018" level="WARN">Imported resource file 'D:\Assingment API\workshop_automate\keyword\ui\pages\login_page.robot' is empty.</msg>
+<msg time="2026-12-13T15:20:34.754254" level="WARN">Imported resource file 'D:\Assingment API\workshop_automate\keyword\ui\feature\login_feature.robot' is empty.</msg>
+</errors>
+</robot>
