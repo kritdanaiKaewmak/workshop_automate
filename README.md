@@ -2,16 +2,20 @@
 
 โปรเจคสำหรับทดสอบอัตโนมัติ (Test Automation) ด้วย [Robot Framework](https://robotframework.org/) และ SeleniumLibrary
 
+## Link
+
+https://drive.google.com/drive/folders/1bYzKZ_U6fYBkphD1Gj8ncsxwMEKM6WaU?usp=sharing
+
 ## 📚 Library ที่ใช้ในโปรเจค
 
-| Library | ประเภท | คำอธิบาย |
-|---|---|---|
-| `SeleniumLibrary` | External | ควบคุมเว็บเบราว์เซอร์สำหรับทดสอบเว็บแอปพลิเคชัน |
-| `Collections` | Standard | จัดการ List และ Dictionary |
-| `String` | Standard | จัดการข้อความ (String) |
-| `DateTime` | Standard | จัดการวันที่และเวลา |
-| `BuiltIn` | Standard | Keyword พื้นฐานของ Robot Framework (โหลดให้อัตโนมัติ) |
-| `OperatingSystem` | Standard | จัดการไฟล์ โฟลเดอร์ และคำสั่งของระบบปฏิบัติการ |
+| Library           | ประเภท   | คำอธิบาย                                              |
+| ----------------- | -------- | ----------------------------------------------------- |
+| `SeleniumLibrary` | External | ควบคุมเว็บเบราว์เซอร์สำหรับทดสอบเว็บแอปพลิเคชัน       |
+| `Collections`     | Standard | จัดการ List และ Dictionary                            |
+| `String`          | Standard | จัดการข้อความ (String)                                |
+| `DateTime`        | Standard | จัดการวันที่และเวลา                                   |
+| `BuiltIn`         | Standard | Keyword พื้นฐานของ Robot Framework (โหลดให้อัตโนมัติ) |
+| `OperatingSystem` | Standard | จัดการไฟล์ โฟลเดอร์ และคำสั่งของระบบปฏิบัติการ        |
 
 > **หมายเหตุ:** `Collections`, `String`, `DateTime`, `BuiltIn` และ `OperatingSystem` เป็น Standard Library ที่มาพร้อมกับ `robotframework` อยู่แล้ว ไม่ต้องติดตั้งเพิ่ม มีเพียง `SeleniumLibrary` เท่านั้นที่ต้องติดตั้งแยก
 
@@ -134,11 +138,11 @@ robot --outputdir results tests/
 
 หลังรันเสร็จจะได้ไฟล์ดังนี้
 
-| ไฟล์ | คำอธิบาย |
-|---|---|
-| `report.html` | รายงานสรุปผลการทดสอบ |
-| `log.html` | Log รายละเอียดทุก Keyword |
-| `output.xml` | ข้อมูลผลลัพธ์รูปแบบ XML |
+| ไฟล์          | คำอธิบาย                  |
+| ------------- | ------------------------- |
+| `report.html` | รายงานสรุปผลการทดสอบ      |
+| `log.html`    | Log รายละเอียดทุก Keyword |
+| `output.xml`  | ข้อมูลผลลัพธ์รูปแบบ XML   |
 
 ## 📁 โครงสร้างโปรเจค (ตัวอย่าง)
 
@@ -156,12 +160,12 @@ robot --outputdir results tests/
 
 ## 🛠️ แก้ไขปัญหาเบื้องต้น (Troubleshooting)
 
-| ปัญหา | วิธีแก้ |
-|---|---|
-| `'robot' is not recognized` | ตรวจสอบว่า Activate venv แล้ว หรือเพิ่ม Python Scripts ใน `PATH` |
-| `ImportError: No module named SeleniumLibrary` | รัน `pip install -r requirements.txt` ใหม่ใน venv ที่ใช้งานอยู่ |
-| SeleniumLibrary ขึ้นขีดเส้นใต้สีแดงใน VS Code | เลือก Python Interpreter ของ venv (`Ctrl+Shift+P` → *Python: Select Interpreter*) แล้วรีโหลด VS Code |
-| เปิดเบราว์เซอร์ไม่ได้ / Driver ไม่ตรงเวอร์ชัน | อัปเดตเบราว์เซอร์ และ `pip install --upgrade selenium` |
+| ปัญหา                                          | วิธีแก้                                                                                              |
+| ---------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `'robot' is not recognized`                    | ตรวจสอบว่า Activate venv แล้ว หรือเพิ่ม Python Scripts ใน `PATH`                                     |
+| `ImportError: No module named SeleniumLibrary` | รัน `pip install -r requirements.txt` ใหม่ใน venv ที่ใช้งานอยู่                                      |
+| SeleniumLibrary ขึ้นขีดเส้นใต้สีแดงใน VS Code  | เลือก Python Interpreter ของ venv (`Ctrl+Shift+P` → _Python: Select Interpreter_) แล้วรีโหลด VS Code |
+| เปิดเบราว์เซอร์ไม่ได้ / Driver ไม่ตรงเวอร์ชัน  | อัปเดตเบราว์เซอร์ และ `pip install --upgrade selenium`                                               |
 
 ## 🔄 อัปเดต Library
 
