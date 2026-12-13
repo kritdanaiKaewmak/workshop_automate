@@ -1,0 +1,11 @@
+# Robot Framework core
+# (รวม Standard Libraries: BuiltIn, Collections, String, DateTime, OperatingSystem)
+robotframework>=7.0
+
+# SeleniumLibrary สำหรับทดสอบเว็บเบราว์เซอร์
+robotframework-seleniumlibrary>=6.3.0
+
+# Selenium WebDriver (SeleniumLibrary จะดึงมาให้อัตโนมัติ แต่ระบุไว้เพื่อควบคุมเวอร์ชัน)
+selenium>=4.10.0
+
+pyyaml
